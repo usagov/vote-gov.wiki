@@ -19,4 +19,10 @@ releases / deployments for `18F/vote-gov`.
 
 ## [Label glossary](Label-glossary)
 
-A glossary of the labels used on the Vote.usa.go to help you get a better understanding on what they mean and how we use them.
+A glossary of the labels used on the Vote.usa.go to help you get a better
+understanding on what they mean and how we use them.
+
+## [Troubleshooting](Troubleshooting)
+
+A catalog of things that may go wrong in building the project and how to fix
+them.
