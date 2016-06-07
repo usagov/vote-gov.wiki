@@ -10,7 +10,7 @@ Assistance Commission Calendar] [eac-calendar].
 
 [eac-calendar]: http://www.eac.gov/voter_resources/election_calendar.aspx "EAC Calendar"
 
-## [Github Flow for `18F/vote-gov`](github-flow-18f-vote-gov)
+## [Github Flow for `18F/vote-gov`](Github-Flow-18F-Vote-gov)
 
 The `18F/vote-gov` repository follows a modified Github flow. We have two
 deployable branches called `staging` and `master`. The Github Flow documentation
