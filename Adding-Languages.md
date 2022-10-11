@@ -6,7 +6,7 @@
 | `<LANG-CODE>`   | placement variable for when the 2 character language code for the new language needs to be used. Standardized language codes can be found here: https://www.loc.gov/standards/iso639-2/php/code_list.php | English: en, Spanish: es, French: fr
 | `<TEMPLATE>` | the file name for a template page | footer.json, homepage.json, register.json
 
-## 1. Adding the converted template data to the codebase
+## 1. Adding the translation data to the codebase
 <ol type="a">
     <li>Create a new folder to hold the template <b>data in data/translations/< LANG-CODE ></b>. Open the JSON file in your code editor and break it into individual JSON files following this structure:</li>
 
