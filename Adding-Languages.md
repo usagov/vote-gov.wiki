@@ -8,33 +8,8 @@
 
 ## 1. Adding the translation data to the codebase
 <ol type="a">
-    <li>Create a new folder to hold the template <b>data in data/translations/< LANG-CODE ></b>. Open the JSON file in your code editor and break it into individual JSON files following this structure:</li>
-
-```
-    data
-    └─── translations
-        └─── <LANG-CODE>
-            │   accordion.json
-            │   day_number.json
-            │   error.json
-            │   footer.json
-            │   homepage.json
-            │   months.json
-            │   register.json
-            │   state_data.json
-            │   years.json            
-```
-
-  <li>In the <b>state-data.json</b> file make the following adjustments:</li>
-  <ol type="a">
-    <li>Find and replace <b>"state_object"</b> with <b>{}</b></li>
-    <li>Then move properties below into the object for each state</li>
-    <li>Then do a find and replace all for <b>_[0-9][0-9]</b> and <b>_[0-9]</b> and replace will empty string</li>
-  </ol>
-  <li>Within <b>config/_default/languages.json</b> add the global configuration information from the converted JSON for the new language.</li>
-  <li>Convert properties prefixed with <b>params</b> to an object <b>"params": {}</b> and remove the prefix
-  <li>Below is an example of the format done in English and a description of each parameter value. This step initializes the language in the Hugo environment and provides some global parameters to the template. Check that each value is included in the new language's configuration.
-  <li>Format:
+    <li>Within <b>config/_default/languages.json</b> add the global configuration information from the converted JSON for the new language.</li>
+<li>Below is an example of the format done in English and a description of each parameter value. This step initializes the language in the Hugo environment and provides some global parameters to the template. Check that each value is included in the new language's configuration. </br> Format:
 
   ```
   "en": {
@@ -49,11 +24,9 @@
 
     }
   ```
-  <ol type="i">
-    <li>convert properties prefixed with <b>params__</b> to an object <b>"params": {}</b> and remove the prefix</li>
-  </ol>
+</li>
 
-  <li>Global Value Descriptions:</li>
+  <li><strong>Global Value Descriptions:</strong></li>
     <ol type="i">
       <li>"en": 2 character language code. Use this code list for reference: https://www.loc.gov/standards/iso639-2/php/code_list.php</li>
       <li>"contentDir": Points to the location of the language's markdown files in the content folder. Each language's content directory is set using the contentDir param and must be "content/\<language code\>".</li>
@@ -63,8 +36,8 @@
       <li>"Owner": The text that appears above the site logo in the navigation bar.</li>
       <li>"language_direction": The direction the language is read in.
       <ol>
-        <li>ltr, for languages that are written from the left to the right (like English)</li>
-        <li>rtl, for languages that are written from the right to the left (like Arabic)</li>
+        <li>"ltr" for languages that are written from the left to the right (like English)</li>
+        <li>"rtl" for languages that are written from the right to the left (like Arabic)</li>
       </ol>
       <li>"publishDir": Points to the location of where the files are getting generated and must be "tmp/public/\<language code\>".</li>
       <li>"register_path": The path segment for the registered value. In English it's "register" and in Spanish it's "registrar". All other translations will use the english "register" path.</li>
@@ -78,6 +51,25 @@
       <li>"english_languageName": The English name of the language being added.</li>
     </ol>
   </ol>
+
+<li>Create a new folder to hold the template <b>data in data/translations/< LANG-CODE ></b>. Open the JSON file in your code editor and break it into individual JSON files following this structure:
+</br>
+```
+    data
+    └─── translations
+        └─── <LANG-CODE>
+            │   accordion.json
+            │   day_number.json
+            │   error.json
+            │   footer.json
+            │   homepage.json
+            │   months.json
+            │   register.json
+            │   state_data.json
+            │   years.json            
+```
+</li>
+
 
 ## 2. Compiling the content and testing
 <ol type="a">
