@@ -70,10 +70,10 @@
 
 ## 2. Compiling the content and testing
 1. `npm run build` to convert the data json into markdown content files.
-2. `npm run dev` to test.
+2. `npm start` to test.
 3. Navigate to a state page and check that the "Last Updated" date is formatted properly according to the translation provided. Check that Hugo's date format function properly translates the date. If it does not you will need to create a custom format in `layouts/partials/date.html`.
 
 ## 3. Updating state data
 1. If you try to edit the .md content files directly, they will be overridden by gulp. Follow these steps to edit state data safely.
    1. Add or edit state data in `data/translations/[LANG-CODE]/state-data.json`
-   2. Run `npm run gulp data` to regenerate the content files
+   2. Run `npm run build` to regenerate the content files
