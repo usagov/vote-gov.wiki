@@ -24,7 +24,7 @@
 <li>
 
 **Global Value Descriptions:**
-- "**en**": 2 character language code. Use this code list for reference: https://www.loc.gov/standards/iso639-2/php/code_list.php
+- "**en**": 2 character `[LANG-CODE]`. Use this code list for reference: https://www.loc.gov/standards/iso639-2/php/code_list.php
 - "**contentDir**": Points to the location of the language's markdown files in the content folder. Each language's content directory is set using the contentDir param and must be "content/\<language code\>".
 - "**title**": How the title of the page should appear in the browser tab translated from "Voter Registration".
 - "**languageName**": Endonymic name of the language.
