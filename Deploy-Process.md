@@ -1,8 +1,8 @@
 ## Merge PRs that are code approved, passed testing and that have been marked as ready for release 
 
 * Make sure the PR is merging into `staging` branch 
-* If it's a single commit you can *rebase* the branch and merge 
-* If it's multiple commits you can *squash* the commits and merge 
+* If it's a single commit you can **rebase** the branch and merge 
+* If it's multiple commits you can **squash** the commits and merge 
 * Always make sure the commit message contains a reference to the ticket number 
 * Depending on the order of merging and code changes, merge conflicts may appear. Deal with them before merging. 
 * Each PR will need to be approved by someone other than the creator. Plan accordingly. 
@@ -11,9 +11,9 @@
 
 * Once you have merged in all PRs for the release, make a PR from `staging` into `master` 
 * Add a title that is descriptive of the most prominent aspect of the release. See previous releases for examples. 
-* Add a *CHANGELOG* to the PR description including the ticket numbers with short ticket description. At the end tag @jpyuda. If the list is too long, you can omit the ticket descriptions. 
+* Add a **CHANGELOG** to the PR description including the ticket numbers with short ticket description. At the end tag @jpyuda. If the list is too long, you can omit the ticket descriptions. 
 * Approval is not required to merge this PR. 
-* Make sure that you are using the *merge* commit method _DO NOT_ use rebase or squash 
+* Make sure that you are using the **merge** commit method _DO NOT_ use rebase or squash 
 
 ## Monitor the deploy in pages.cloud.gov 
 
