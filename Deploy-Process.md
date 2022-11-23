@@ -1,4 +1,4 @@
-## Merge PRs that are code approved, passed testing and that have been marked as ready for release 
+## Merge ticketed PRs that are code approved, passed testing and that have been marked as ready for release 
 
 * Make sure the PR is merging into `staging` branch 
 * If it's a single commit you can **rebase** the branch and merge 
