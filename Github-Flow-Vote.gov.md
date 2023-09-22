@@ -1,4 +1,4 @@
-# Github Workflow for `18F/vote-gov`
+# Github Workflow for `usagov/vote-gov`
 
 The Github workflow for the `18F/vote-gov` repository is shown in the image
 below. Solid lines indicate that the step is automatic and continuous
