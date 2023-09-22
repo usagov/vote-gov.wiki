@@ -1,7 +1,6 @@
 Vote.gov uses https://semver.org/ standards for release naming conventions.
 
-## Example: v107.15.1
-(vMAJOR.MINOR.PATCH)
+## Example: v107.15.1 (vMAJOR.MINOR.PATCH)
 
 In the example above, `107` (MAJOR) identifies the Hugo version as documented in this file https://github.com/usagov/vote-gov/blob/staging/.hugo-version.
 
