@@ -27,3 +27,15 @@ After you have merged the release PR in GitHub, launch the page.cloud.gov ` usag
   * Test and verify that each ticket was successfully deployed 
   * Mark the ticket as *done* and resolution as *done* 
   * Add a comment "Successfully deployed" with a link to reference and verify the task is complete 
+
+## Create a official release in Github
+After confirming that the deploy was successful you must create a release and release tag to document the release state.
+
+* Visit the releases page https://github.com/usagov/vote-gov/releases and click on the "Draft new release" button.
+* The target should be `master` and you must create a new associated tag
+  * The tag name will follow the [tag naming conventions]()
+* The release title should match the tag name.
+* Use the "generate release notes" button to autopopulate with the commit history changes and add the sprint number above the generated content. 
+* "Set as latest release" should be checked then click "Publish release"
+
+Congratulations! This step completes the deploy process for vote.gov.
