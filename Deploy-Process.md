@@ -36,6 +36,6 @@ After confirming that the deploy was successful you must create a release and re
   * The tag name will follow the [tag naming conventions](https://github.com/usagov/vote-gov/wiki/Tag-naming-conventions)
 * The release title should match the tag name.
 * Use the "generate release notes" button to autopopulate with the commit history changes and add the sprint number above the generated content. 
-* "Set as latest release" should be checked then click "Publish release"
+* Ensure the "Set as latest release" is checked then click "Publish release"
 
 Congratulations! This step completes the deploy process for vote.gov.
