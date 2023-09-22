@@ -10,7 +10,7 @@
 ## Create a release PR 
 
 * Once you have merged in all PRs for the release, make a PR from `staging` into `master` 
-* Add a title that is descriptive of the most prominent aspect of the release. See previous releases for examples. 
+* Add a title that includes the sprint number and identifies which branch we are merging into. See previous releases for examples. 
 * Add a **CHANGELOG** to the PR description including the ticket numbers with short ticket description. At the end tag @jpyuda. If the list is too long, you can omit the ticket descriptions. 
 * Approval is not required to merge this PR. 
 * Make sure that you are using the **merge** commit method _DO NOT_ use rebase or squash 
