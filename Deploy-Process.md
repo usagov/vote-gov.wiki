@@ -33,7 +33,7 @@ After confirming that the deploy was successful you must create a release and re
 
 * Visit the releases page https://github.com/usagov/vote-gov/releases and click on the "Draft new release" button.
 * The target should be `master` and you must create a new associated tag
-  * The tag name will follow the [tag naming conventions]()
+  * The tag name will follow the [tag naming conventions](https://github.com/usagov/vote-gov/wiki/Tag-naming-conventions)
 * The release title should match the tag name.
 * Use the "generate release notes" button to autopopulate with the commit history changes and add the sprint number above the generated content. 
 * "Set as latest release" should be checked then click "Publish release"
